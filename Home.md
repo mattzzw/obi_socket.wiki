@@ -1,7 +1,7 @@
 # Welcome to the obi_socket wiki!
 
 - [Hardware](#hardware)
-- [Adding Connections](#adding-connections)
+- [Adding a Serial Interface](#adding-a-serial-interface)
 - [Flashing the Device](#flashing-the-device)
 ----
 
@@ -36,6 +36,11 @@ In addition to `RX/TX/GND` you are going to need a wire connected to `IO0`.
 `IO0` is required to be pulled to GND during reset (`S2`) in order to put the ESP into `UART download` mode. E.g. by briefly connecting it to the ESP8266 shield.
 
 [[/images/pcb_bottom_notes.jpeg|PCB bottom side]]
+
+I used breadboard jumper cables and some shrink tubing for isolation.
+
+[[/images/pcb_top_wires.jpeg|PCB with wires]]
+
 
 ## Flashing the device
 
