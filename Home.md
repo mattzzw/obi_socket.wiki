@@ -39,7 +39,7 @@ In addition to `RX/TX/GND` you are going to need a wire connected to `IO0`.
 
 I used breadboard jumper cables and some shrink tubing for isolation.
 
-[[/images/pcb_top_wires.jpeg|PCB with wires]]
+[[/images/pcb_top_wires.jpg|PCB with wires]]
 
 
 ## Flashing the device
