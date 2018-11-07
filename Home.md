@@ -32,7 +32,7 @@ The design is based around an ESP8266 WROOM-02 module
 As you can see, there is no obvious serial port connection available. 
 But the designers were kind enough to provide connections on the bottom side of the pcb that are easy to solder.
 
-In addition to `RX/TX/GND` you are going to need a wire connected to `IO0`.
+In addition to `RX/TX/GND` (from top to bottom) you are going to need a wire connected to `IO0`.
 `IO0` is required to be pulled to GND during reset (`S2`) in order to put the ESP into `UART download` mode. E.g. by briefly connecting it to the ESP8266 shield.
 
 [[/images/pcb_bottom_notes.jpeg|PCB bottom side]]
