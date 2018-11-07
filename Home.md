@@ -5,6 +5,7 @@
 - ESP8266 WROOM-02 module
 
 | Port | Desc. |
+|------|--------|
 | IO5  | On/Off switch |
 | IO12 | red LED |
 | IO13 | green LED |
