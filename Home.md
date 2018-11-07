@@ -34,4 +34,6 @@ IO0 is required to be pulled to GND during reset in order to put the ESP into `U
 - Pull IO0 to GND during reset
 - Optional - Backup flash: `esptool.py --port /dev/cu.usbserial --baud 460800 read_flash 0 2097152 orig_fw.bin`
 - Erase flash: `sptool.py --port /dev/cu.usbserial-A603Y0LE -b 460800  erase_flash`
-- Flash micropython: `esptool -p /dev/cu.usbserial -b 115200 write_flash 0 firmware-combined.bin``
+- Flash micropython: `esptool -p /dev/cu.usbserial -b 115200 write_flash 0 firmware-combined.bin`
+
+
