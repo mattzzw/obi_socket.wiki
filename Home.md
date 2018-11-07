@@ -19,8 +19,19 @@ PCB bottom side
 
 [[/images/pcb_bottom.jpg|PCB bottom side]]
 
+## Adding connections
+
 As you can see, there is no obvious serial port connection available. 
-But the designers were kind enough to provide connections on the bottom side of the pcb
+But the designers were kind enough to provide connections on the bottom side of the pcb.
+
+IO0 is required to be pulled to GND during reset in order to put the ESP into `UART download` mode.  
 
 [[/images/pcb_bottom_notes.jpeg|PCB bottom side]]
 
+## Flashing the device
+
+- Connect serial port (RX/TX/GND) 
+- Pull IO0 to GND during reset
+- Optional - Backup flash: `esptool.py --port /dev/cu.usbserial --baud 460800 read_flash 0 2097152 orig_fw.bin`
+- Erase flash: `sptool.py --port /dev/cu.usbserial-A603Y0LE -b 460800  erase_flash`
+- Flash micropython: `esptool -p /dev/cu.usbserial -b 115200 write_flash 0 firmware-combined.bin``
