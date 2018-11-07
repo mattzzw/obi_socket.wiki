@@ -1,8 +1,8 @@
 # Welcome to the obi_socket wiki!
 
 - [Hardware](#hardware)
-- [Connection](#adding-connections)
-- [Flashing](#flashing-the-device)
+- [Adding Connections](#adding-connections)
+- [Flashing the Device](#flashing-the-device)
 ----
 
 ## Hardware
