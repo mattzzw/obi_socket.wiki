@@ -7,29 +7,33 @@
 
 ## Hardware
 
-- ESP8266 WROOM-02 module
+To open the case your best option is a tri-wing bit. Or a power drill.
 
-| Port | Desc. |
+The design is based around an ESP8266 WROOM-02 module
+
+| ESP Port | Desc. |
 |------|--------|
-| IO5  | On/Off switch |
+| IO5  | S1, On/Off switch |
+| Reset | S2, reset |
 | IO12 | red LED |
 | IO13 | green LED |
 | IO4  | relay |
 
-PCB top side
+### PCB top side
 
 [[/images/pcb_top.jpg|PCB top side]]
 
-PCB bottom side
+### PCB bottom side
 
 [[/images/pcb_bottom.jpg|PCB bottom side]]
 
-## Adding connections
+## Adding a serial interface
 
 As you can see, there is no obvious serial port connection available. 
-But the designers were kind enough to provide connections on the bottom side of the pcb.
+But the designers were kind enough to provide connections on the bottom side of the pcb that are easy to solder.
 
-IO0 is required to be pulled to GND during reset in order to put the ESP into `UART download` mode.  
+In addition to `RX/TX/GND` you are going to need a wire connected to `IO0`.
+`IO0` is required to be pulled to GND during reset (`S2`) in order to put the ESP into `UART download` mode. E.g. by briefly connecting it to the ESP8266 shield.
 
 [[/images/pcb_bottom_notes.jpeg|PCB bottom side]]
 
