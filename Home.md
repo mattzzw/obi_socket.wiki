@@ -1,5 +1,10 @@
 # Welcome to the obi_socket wiki!
 
+- [Hardware](#hardware)
+- [Connection](#adding)
+- [Flashing](#flashing)
+
+
 ## Hardware
 
 - ESP8266 WROOM-02 module
