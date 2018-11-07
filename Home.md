@@ -17,5 +17,10 @@ PCB top side
 
 PCB bottom side
 
-[[/images/pcb_bottom.jpg|PCB top side]]
+[[/images/pcb_bottom.jpg|PCB bottom side]]
+
+As you can see, there is no obvious serial port connection available. 
+But the designers were kind enough to provide connections on the bottom side of the pcb
+
+[[/images/pcb_bottom_notes.jpg|PCB bottom side]]
 
