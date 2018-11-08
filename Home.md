@@ -53,7 +53,7 @@ I used breadboard jumper cables and some shrink tubing for isolation.
 
 - Erase flash: 
 
-`sptool.py --port /dev/cu.usbserial --baud 460800  erase_flash`
+`esptool.py --port /dev/cu.usbserial --baud 460800  erase_flash`
 
 - Flash micropython: 
 
