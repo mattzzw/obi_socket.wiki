@@ -47,15 +47,18 @@ I used breadboard jumper cables and some shrink tubing for isolation.
 - Connect serial port (RX/TX/GND) 
 - Pull IO0 to GND during reset
 - Optional - Backup flash
+- I'm using `/dev/cu.usbserial` in the following commands, this may vary depending on the device you are using.
 
 `esptool.py --port /dev/cu.usbserial --baud 460800 read_flash 0 2097152 orig_fw.bin`
 
 - Erase flash: 
 
-`sptool.py --port /dev/cu.usbserial-A603Y0LE -b 460800  erase_flash`
+`sptool.py --port /dev/cu.usbserial --baud 460800  erase_flash`
 
 - Flash micropython: 
 
-`esptool -p /dev/cu.usbserial -b 115200 write_flash 0 firmware-combined.bin`
+`esptool -p /dev/cu.usbserial --baud 460800 write_flash 0 firmware-combined.bin`
+
+If you are getting errors, try a lower baud rate (230400 or 115200).
 
 This firmware image is based on micropython 1.9.4 and already includes [Picoweb](https://github.com/pfalcon/picoweb) as frozen byte code.
