@@ -3,6 +3,7 @@
 - [Hardware](#hardware)
 - [Adding a Serial Interface](#adding-a-serial-interface)
 - [Flashing the Device](#flashing-the-device)
+- [Setting up the Device](#setting-up-the-device)
 ----
 
 ## Hardware
@@ -62,3 +63,29 @@ I used breadboard jumper cables and some shrink tubing for isolation.
 If you are getting errors, try a lower baud rate (230400 or 115200).
 
 This firmware image is based on micropython 1.9.4 and already includes [Picoweb](https://github.com/pfalcon/picoweb) as frozen byte code.
+
+## Setting up the Device
+
+### Prepare WebREPL
+
+Setup webrepl on the esp via serial connection, (my serial port is `/dev/cu.usbserial`, change it to whatever device you are using)
+
+`screen /dev/cu.usbserial 115200`
+
+Now enable/set up webREPL:
+
+`import webrepl_setup`
+
+Enable the demon and provide a password.
+
+### Use WebREPL client to copy files to the ESP
+
+In order to copy files over wifi you need to clone https://github.com/micropython/webrepl
+
+Edit `copy_files.sh` according to your serial port and the password you provided.
+
+Replug/reset the ESP.
+
+Once the system is flashed and restarted the socket will show up as an wireless access point with the name `MicroPython-AABBCC`. The password for the WiFi is micropythoN (note the upper-case N). Its IP address will be 192.168.4.1 once you connect to its network.
+
+Now you can either use the webREPL page or `copy_files.sh` to transfer the python files to the ESP.
