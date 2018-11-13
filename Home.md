@@ -89,3 +89,7 @@ Replug/reset the ESP.
 Once the system is flashed and restarted the socket will show up as an wireless access point with the name `MicroPython-AABBCC`. The password for the WiFi is micropythoN (note the upper-case N). Its IP address will be 192.168.4.1 once you connect to its network.
 
 Now you can either use the webREPL page or `copy_files.sh` to transfer the python files to the ESP.
+
+## Setting up the wifi client
+
+Browse to http://192.168.4.1/setup and enter the wifi client ssid/pw and reboot the device.
