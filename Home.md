@@ -9,13 +9,13 @@
 ----
 ## Warning
 
-:bangbang:
+:bangbang: ⚠️ ‼️ 
 
-Working on electricity is dangerous. Working on power sockets can kill you!
+Working on electricity is dangerous. Working on power sockets **can** kill you!
 
 You can easily blow up your scope, your notebook or yourself. Be careful. Be super extra careful!
-
-Use an isolating transformer if you want to connect the serial port (GND != GND!). (Or at least remove the charger from your notebook or you will see sparks.)
+Even little things like connecting a serial port or a scope can have serious consequences (GND != GND!). 
+Use an isolating transformer.
 
 I'm not joking.
 
