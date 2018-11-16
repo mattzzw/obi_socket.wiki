@@ -7,6 +7,17 @@
 - [Setting up the wifi client](#setting-up-the-wifi-client)
 
 ----
+## Warning
+
+:bangbang:
+
+Working on electricity is dangerous. Working on power sockets can kill you!
+
+You can easily blow up your scope, your notebook or yourself. Be careful. Be super extra careful!
+
+Use an isolating transformer if you want to connect the serial port (GND != GND!). (Or at least remove the charger from your notebook or you will see sparks.)
+
+I'm not joking.
 
 ## Hardware
 
