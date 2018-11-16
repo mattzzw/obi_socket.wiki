@@ -9,7 +9,7 @@
 ----
 ## Warning
 
-:bangbang: ⚠️ ‼️ 
+:bangbang: :warning: :bangbang:
 
 Working on electricity is dangerous. Working on power sockets **can** kill you!
 
