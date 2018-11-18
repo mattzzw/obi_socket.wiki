@@ -105,7 +105,10 @@ Now you can either use the webREPL page or `copy_files.sh` to transfer the pytho
 
 ## Setting up the wifi client
 
-Browse to http://192.168.4.1/setup and enter the wifi client ssid/pw and reboot the device.
-Once the the socket reboots it will flash the green LED while trying to connect. If the wifi client connection succeeds, the green LED will light up continuously.
+Browse to http://192.168.4.1/setup and enter the wifi client `ssid`, `password` and `hostname` and reboot the device.
 
-To reset/delete the wifi config press the ON/OFF button for about 4 seconds. The red LED will flash and the socket will reboot to setup-mode (access point available).
+Once the the socket reboots it will flash the green LED while trying to connect (timeout is about 10 seconds). If the wifi client connection succeeds, the green LED will light up continuously and access-point mode is stopped.
+
+Depending on your dhcp server setup the socket can now be addressed at http://obi-socket
+
+To reset/delete the wifi config press the ON/OFF button for about 4 seconds. The red LED will flash and the socket will reboot to setup-mode (access-point available).
