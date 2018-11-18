@@ -51,7 +51,9 @@ In addition to `RX/TX/GND` (from top to bottom) you are going to need a wire con
 
 [[/images/pcb_bottom_notes.jpeg|PCB bottom side]]
 
-I used breadboard jumper cables and some shrink tubing for isolation.
+I used breadboard jumper cables.
+
+[[/images/pcb_bottom_wires.jpg|PCB with wires]]
 
 [[/images/pcb_top_wires.jpg|PCB with wires]]
 
