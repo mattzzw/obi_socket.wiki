@@ -117,7 +117,7 @@ Browse to http://192.168.4.1/setup and enter the wifi client `ssid`, `password` 
 
 Once the the socket reboots it will flash the green LED while trying to connect (timeout is about 10 seconds). If the wifi client connection succeeds, the green LED will light up continuously and access-point mode is stopped.
 
-Depending on your dhcp server setup the socket can now be addressed at http://obi-socket
+Depending on your dhcp server setup the socket can now be addressed at http://obi-socket (or whatever hostname you provided during setup).
 
 To reset/delete the wifi config press the ON/OFF button for about 10 seconds until the red LED starts flashing and the socket will reboot to setup-mode (access-point available).
 
