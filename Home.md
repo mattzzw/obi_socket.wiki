@@ -111,4 +111,6 @@ Once the the socket reboots it will flash the green LED while trying to connect 
 
 Depending on your dhcp server setup the socket can now be addressed at http://obi-socket
 
-To reset/delete the wifi config press the ON/OFF button for about 4 seconds. The red LED will flash and the socket will reboot to setup-mode (access-point available).
+To reset/delete the wifi config press the ON/OFF button for about 10 seconds until the red LED starts flashing and the socket will reboot to setup-mode (access-point available).
+
+
