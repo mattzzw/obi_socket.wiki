@@ -99,10 +99,13 @@ Edit `copy_files.sh` according to your serial port and the password you provided
 
 Replug/reset the ESP.
 
-Once the system is flashed and restarted the socket will show up as an wireless access point with the name `MicroPython-AABBCC`. The password for the WiFi is micropythoN (note the upper-case N). Its IP address will be 192.168.4.1 once you connect to its network.
+Once the system is flashed and restarted the socket will show up as an wireless access point with the name `obi_socket-AABBCC` (AABBCC are the last 6 digits of its MAC address). The default password for the WiFi is `myobiPassword`. You can change the default password in `config.py`. Its IP address will be 192.168.4.1 once you connect to its network.
 
 Now you can either use the webREPL page or `copy_files.sh` to transfer the python files to the ESP.
 
 ## Setting up the wifi client
 
 Browse to http://192.168.4.1/setup and enter the wifi client ssid/pw and reboot the device.
+Once the the socket reboots it will flash the green LED while trying to connect. If the wifi client connection succeeds, the green LED will light up continuously.
+
+To reset/delete the wifi config press the ON/OFF button for about 4 seconds. The red LED will flash and the socket will reboot to setup-mode (access point available).
