@@ -58,10 +58,16 @@ I used breadboard jumper cables and some shrink tubing for isolation.
 
 ## Flashing the device
 
+:warning: Don't blow up your pc/notebook. Connecting the GND leads of the serial/usb converter while your PC is plugged into mains power is not recommendet.  Don't do this if you don't know what you are doing. Seriously.
+
+Using a notebook unplugged from mains is OK.
+
 - Connect serial port (RX/TX/GND) 
 - Pull IO0 to GND during reset
-- Optional - Backup flash
 - I'm using `/dev/cu.usbserial` in the following commands, this may vary depending on the device you are using.
+
+- Optional - Backup flash:
+
 
 `esptool.py --port /dev/cu.usbserial --baud 460800 read_flash 0 2097152 orig_fw.bin`
 
