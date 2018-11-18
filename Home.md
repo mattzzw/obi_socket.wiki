@@ -95,13 +95,13 @@ Enable the demon and provide a password.
 
 In order to copy files over wifi you need to clone https://github.com/micropython/webrepl
 
-Edit `copy_files.sh` according to your serial port and the password you provided.
+Edit `cp_esp.sh` according to your serial port and the password you provided.
 
 Replug/reset the ESP.
 
 Once the system is flashed and restarted the socket will show up as an wireless access point with the name `obi_socket-AABBCC` (AABBCC are the last 6 digits of its MAC address). The default password for the WiFi is `myobiPassword`. You can change the default password in `config.py`. Its IP address will be 192.168.4.1 once you connect to its network.
 
-Now you can either use the webREPL page or `copy_files.sh` to transfer the python files to the ESP.
+Now you can either use the webREPL page or `./cp_esp.sh *.py` to transfer the python files to the ESP.
 
 ## Setting up the wifi client
 
