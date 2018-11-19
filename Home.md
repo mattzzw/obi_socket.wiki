@@ -70,7 +70,7 @@ In addition to `RX/TX/GND` (from top to bottom) you are going to need a wire con
 
 [[/images/pcb_bottom_notes.jpeg|PCB bottom side]]
 
-I used breadboard jumper cables.
+I used breadboard jumper cables. The 5V cable is missing in the photo, I added it a bit later... ;-)
 
 [[/images/pcb_bottom_wires.jpg|PCB with wires]]
 
