@@ -13,11 +13,13 @@
 
 Working on electricity is dangerous. Working on power sockets **can** kill you!
 
-You can easily blow up your scope, your notebook or yourself. Be careful. Be super extra careful!
+If your socket's case is open and is connected to mains you can easily blow up your scope, your notebook or yourself if you touch the wrong bits. Be careful. Be super extra careful!
 Even little things like connecting a serial port or a scope can have serious consequences (GND != GND!). 
 Use an isolating transformer.
 
 I'm not joking.
+
+The much safer way: Power your ESP with 5V. See below.
 
 ## Hardware
 
@@ -49,6 +51,8 @@ But the designers were kind enough to provide connections on the bottom side of 
 In addition to `RX/TX/GND` (from top to bottom) you are going to need a wire connected to `IO0`.
 `IO0` is required to be pulled to GND during reset (`S2`) in order to put the ESP into `UART download` mode. E.g. by briefly connecting it to the ESP8266 shield.
 
+Connect a cable to the solder points marked with `5V` in order to power the ESP in a safe way when the socket's case is open.
+
 [[/images/pcb_bottom_notes.jpeg|PCB bottom side]]
 
 I used breadboard jumper cables.
@@ -60,9 +64,11 @@ I used breadboard jumper cables.
 
 ## Flashing the device
 
-:warning: Don't blow up your pc/notebook. Connecting the GND leads of the serial/usb converter while your PC is plugged into mains power is not recommendet.  Don't do this if you don't know what you are doing. Seriously.
+:warning: Again: Don't blow up your pc/notebook. Connecting the GND leads of the serial/usb converter while your PC is plugged into mains power is not recommended.  Don't do this if you don't know what you are doing. Seriously.
 
 Using a notebook unplugged from mains is OK.
+
+Much safer: Supplying 5V to the 5V pin (or the high side of the 1117, the cathode of D1 or pins 7/8 of SM7035P).
 
 - Connect serial port (RX/TX/GND) 
 - Pull IO0 to GND during reset
