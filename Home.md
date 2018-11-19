@@ -13,11 +13,13 @@
 
 Working on electricity is dangerous. Working on power sockets **can** kill you!
 
-You can easily blow up your scope, your notebook or yourself. Be careful. Be super extra careful!
+If your socket's case is open and is connected to mains you can easily blow up your scope, your notebook or yourself by touching the wrong bits. Be careful. Be super extra careful!
 Even little things like connecting a serial port or a scope can have serious consequences (GND != GND!). 
 Use an isolating transformer.
 
 I'm not joking.
+
+The much safer way: Power your ESP with 5V. See below.
 
 ## Hardware
 
@@ -49,18 +51,24 @@ But the designers were kind enough to provide connections on the bottom side of 
 In addition to `RX/TX/GND` (from top to bottom) you are going to need a wire connected to `IO0`.
 `IO0` is required to be pulled to GND during reset (`S2`) in order to put the ESP into `UART download` mode. E.g. by briefly connecting it to the ESP8266 shield.
 
+Connect a cable to the solder points marked with `5V` in order to power the ESP in a safe way when the socket's case is open.
+
 [[/images/pcb_bottom_notes.jpeg|PCB bottom side]]
 
-I used breadboard jumper cables and some shrink tubing for isolation.
+I used breadboard jumper cables.
+
+[[/images/pcb_bottom_wires.jpg|PCB with wires]]
 
 [[/images/pcb_top_wires.jpg|PCB with wires]]
 
 
 ## Flashing the device
 
-:warning: Don't blow up your pc/notebook. Connecting the GND leads of the serial/usb converter while your PC is plugged into mains power is not recommendet.  Don't do this if you don't know what you are doing. Seriously.
+:warning: Again: Don't blow up your pc/notebook. Connecting the GND leads of the serial/usb converter while your PC is plugged into mains power is not recommended.  Don't do this if you don't know what you are doing. Seriously.
 
 Using a notebook unplugged from mains is OK.
+
+Much safer: Supplying 5V to the 5V pin (or the high side of the 1117, the cathode of D1 or pins 7/8 of SM7035P).
 
 - Connect serial port (RX/TX/GND) 
 - Pull IO0 to GND during reset
@@ -115,7 +123,7 @@ Browse to http://192.168.4.1/setup and enter the wifi client `ssid`, `password` 
 
 Once the the socket reboots it will flash the green LED while trying to connect (timeout is about 10 seconds). If the wifi client connection succeeds, the green LED will light up continuously and access-point mode is stopped.
 
-Depending on your dhcp server setup the socket can now be addressed at http://obi-socket
+Depending on your dhcp server setup the socket can now be addressed at http://obi-socket (or whatever hostname you provided during setup).
 
 To reset/delete the wifi config press the ON/OFF button for about 10 seconds until the red LED starts flashing and the socket will reboot to setup-mode (access-point available).
 
