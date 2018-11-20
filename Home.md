@@ -46,7 +46,7 @@ The design is based around an ESP8266 WROOM-02 module
 
 ## Powering the Device
 
-Connect a cable to the solder points marked with `5V` in order to power the ESP in a safe way when the socket's case is open. Using the 5V supply (120-150mA will be enough) ensures that the relay will work. 
+During development / flashing connect a cable to the solder points marked with `5V` in order to power the ESP in a safe way when the socket's case is open. Using the 5V supply (120-150mA will be enough) ensures that the relay will work. 
 
 Another option is probably to supply 3.3V directly to the solder point marked with `3.3V` but I haven't tested that. Of course, the relay will not work in this case.
 
@@ -54,9 +54,7 @@ If you are brave (or stupid) you can also power the socket directly from mains.
 
 However...
 
-:warning: Don't blow up your pc/notebook. Connecting the GND leads of the serial/usb converter while your PC is plugged into mains power is not recommended.  Don't do this if you don't know what you are doing. Seriously.
-
-Using a notebook unplugged from mains is OK.
+:warning: Don't blow up your pc/notebook. Connecting the GND leads of the serial/usb converter while your PC/notebook is plugged into mains power is absolutely not recommended.  Don't do this if you don't know what you are doing. Seriously.
 
 Much safer: Supplying 5V to the `5V` pin (or the high side of the 1117, the cathode of D1 or pins 7/8 of SM7035P).
 
