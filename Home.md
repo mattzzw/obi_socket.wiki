@@ -26,7 +26,7 @@ The much safer way: Power your ESP with 5V. See below.
 
 To open the case your best option is a tri-wing bit. Or a power drill.
 
-The design is based around an ESP8266 WROOM-02 module
+The design is based around an ESP8266 WROOM-02 module ([Datasheet](https://espressif.com/sites/default/files/documentation/0c-esp-wroom-02_datasheet_en.pdf)).
 
 | ESP Port | Desc. |
 |------|--------|
