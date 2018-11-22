@@ -28,6 +28,8 @@ To open the case your best option is a tri-wing bit. Or a power drill.
 
 The design is based around an ESP8266 WROOM-02 module ([Datasheet](https://espressif.com/sites/default/files/documentation/0c-esp-wroom-02_datasheet_en.pdf)).
 
+On the supply side there is an SM7035P buck converter supplying ~5V to the relay and an 1117 LDO for 3,3V supply.
+
 | ESP Port | Desc. |
 |------|--------|
 | IO5  | S1, On/Off switch |
