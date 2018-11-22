@@ -96,7 +96,7 @@ I used breadboard jumper cables. The 5V cable is missing in the photo, I added i
 
 If you are getting errors, try a lower baud rate (230400 or 115200).
 
-This firmware image is based on micropython 1.9.4 and already includes [Picoweb](https://github.com/pfalcon/picoweb) as frozen byte code.
+This firmware image is based on micropython 1.9.4 and already includes [Picoweb](https://github.com/pfalcon/picoweb) and umqtt (robust and simple) as frozen byte code.
 
 ## Setting up the Device
 
