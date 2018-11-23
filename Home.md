@@ -138,10 +138,6 @@ Copy css file to ESP via webrepl_cli:
 
 `./cp_esp.sh static/mini-default.css`
 
-
-  die Datei rüber kopieren.
-
-
 ## Setting up the wifi client
 
 Browse to http://192.168.4.1/setup and enter the wifi client `ssid`, `password` and `hostname` and reboot the device.
