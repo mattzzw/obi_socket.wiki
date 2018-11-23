@@ -34,8 +34,8 @@ On the supply side there is an SM7035P buck converter supplying ~5V to the relay
 |------|--------|
 | IO5  | S1, On/Off switch |
 | Reset | S2, reset |
-| IO12 | red LED |
-| IO13 | green LED |
+| IO12 | green LED |
+| IO13 | red LED |
 | IO4  | relay |
 
 ### PCB top side
