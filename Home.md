@@ -104,6 +104,8 @@ This firmware image is based on micropython 1.9.4 and already includes [Picoweb]
 
 ### Prepare WebREPL
 
+This is basically taken from [micropython documentation](http://docs.micropython.org/en/latest/esp8266/tutorial/repl.html)
+
 Setup webrepl on the esp via serial connection, (my serial port is `/dev/cu.usbserial`, change it to whatever device you are using)
 
 `screen /dev/cu.usbserial 115200`
