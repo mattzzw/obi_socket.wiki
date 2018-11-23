@@ -127,6 +127,21 @@ Once the system is flashed and restarted the socket will show up as an wireless 
 Now you can either use the webREPL page or `./cp_esp.sh *.py` to transfer the python files to the ESP.
 Don't forget to copy the .css file into the `static` folder on the ESP as well.
 
+Create `static` folder on ESP (picoweb seems to require that in order to serve css files):
+
+```
+import os
+os.mkdir(’static’)
+````
+
+Copy css file to ESP via webrepl_cli:
+
+`./cp_esp.sh static/mini-default.css`
+
+
+  die Datei rüber kopieren.
+
+
 ## Setting up the wifi client
 
 Browse to http://192.168.4.1/setup and enter the wifi client `ssid`, `password` and `hostname` and reboot the device.
