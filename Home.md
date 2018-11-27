@@ -147,11 +147,11 @@ Restart the device and the web-app should start.
 
 Now the socket opens up an access point for initial configuration with the name "obi-socket-AABBDD". Connect to it with the password "myobiPassword". You can change the default password in `config.py`. Its IP address will be 192.168.4.1 once you connect to its network.
 
-Browse to http://192.168.4.1/setup and enter the wifi client `ssid`, `password` and `hostname` and reboot the device.
+Browse to http://192.168.4.1/setup and enter the wifi client `wifi_ssid`, `wifi_pw` and restart the device.
 
 Once the the socket reboots it will flash the green LED while trying to connect (timeout is about 10 seconds). If the wifi client connection succeeds, the green LED will light up continuously and access-point mode is stopped.
 
-Depending on your dhcp server setup the socket can now be addressed at http://obi-socket (or whatever hostname you provided during setup).
+Depending on your dhcp server setup the socket can now be addressed at http://obi-socket-xxyyzz (or whatever hostname you provided during setup).
 
 To reset/delete the wifi config press the ON/OFF button for about 10 seconds until the red LED starts flashing and the socket will reboot to setup-mode (access-point available).
 
