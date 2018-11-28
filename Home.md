@@ -1,7 +1,8 @@
 # Welcome to the obi_socket Wiki
 
 - [Intro](#intro)
-- [Hacking the Socket](#hacking-the-socket)
+- [Supported Hardware](#supported-hardware)
+- [Warning](#warning)
 - [Web API](#web-api)
 - [MQTT](#mqtt)
 
