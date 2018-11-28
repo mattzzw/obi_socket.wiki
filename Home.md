@@ -28,7 +28,7 @@ If your socket's case is open and is connected to mains you can easily blow up y
 Even little things like connecting a serial port or a scope can have serious consequences (GND != GND!). 
 Use an isolating transformer.
 
-The much safer way: Power your ESP with 5V. 
+The much safer way: Power your socket with 5V or 3v3. 
 
 ## Web API
 
