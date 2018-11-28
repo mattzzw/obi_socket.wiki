@@ -10,6 +10,8 @@
 
 ## Hardware
 
+[[/images/product.jpg|width=400px]]
+
 The hardware used is a 9€ power socket I bought from a hardware store ('OBI') in Germany. It seems to be a newer revision than the other OBI wifi sockets I found on the interwebs. The plastic case says something about EUROMATE GmbH.
 
 To open the case your best option is a tri-wing bit. Or a power drill.
