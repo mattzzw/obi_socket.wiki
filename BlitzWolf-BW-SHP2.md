@@ -3,11 +3,11 @@
 
 ## Hardware
 
-[[/images/bw-shp2/bw-shp2.jpg|bw-shp2]]
+[[/images/bw-shp2/bw-shp2.jpg| width=400px]]
 
 To open the case you will need a triangular bit (2,3mm).
 
-[[/images/bw-shp2/screw.jpg|screw]]
+[[/images/bw-shp2/screw.jpg| height=200px]]
 
 The design is based on the ESP8285 with 1MB integrated flash ([Datasheet](https://www.espressif.com/sites/default/files/documentation/0a-esp8285_datasheet_en.pdf)).
 
@@ -31,9 +31,13 @@ The design is based on the ESP8285 with 1MB integrated flash ([Datasheet](https:
 I'm using 5V to the input pin of the AMS1117 3v3 LDO.
 You can also connect 5V to the pin of the relay (marked on the  bottom side picture of PCB).
 
-[[/images/bw-shp2/5v-supply.jpg|supply]]
+[[/images/bw-shp2/5v-supply.jpg|width=200px]]
 
 Feeding 3v3 directly to Pin 3v3 will also work fine.
 
-[[/images/bw-shp2/cables.jpg|cables]]
+## Adding a Serial Interface
+
+[[/images/bw-shp2/cables.jpg|width=400px]]
+
+## Flashing the Device
 
