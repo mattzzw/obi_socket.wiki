@@ -29,6 +29,7 @@ The design is based on the ESP8285 with 1MB integrated flash ([Datasheet](https:
 ## Powering the Device
 
 I'm using 5V to the input pin of the AMS1117 3v3 LDO.
+You can also connect 5V to the pin of the relay (marked on the  bottom side picture of PCB).
 
 [[/images/bw-shp2/5v-supply.jpg|supply]]
 
