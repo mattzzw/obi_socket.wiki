@@ -14,6 +14,8 @@
 
 The hardware used is a 9€ power socket I bought from a hardware store ('OBI') in Germany. It seems to be a newer revision than the other OBI wifi sockets I found on the interwebs. The plastic case says something about EUROMATE GmbH.
 
+But the basics are the same: LEDs, a button, a relay and an ESP8266. Yay.
+
 To open the case your best option is a tri-wing bit. Or a power drill.
 
 The design is based around an ESP8266 WROOM-02 module ([Datasheet](https://espressif.com/sites/default/files/documentation/0c-esp-wroom-02_datasheet_en.pdf)).
