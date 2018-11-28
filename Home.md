@@ -1,5 +1,4 @@
 # Welcome to the obi_socket Wiki
-
 ## Warning
 
 :bangbang: :warning: :bangbang:
@@ -16,7 +15,7 @@ The much safer way: Power your ESP with 5V.
 
 ## Supported Hardware
 
-- [[OBI socket]]
-- [[BlitzWolf BW SHP2]]
+- ✅ [[OBI socket]]  
+- 🚧 [[BlitzWolf BW SHP2]]
 
 
