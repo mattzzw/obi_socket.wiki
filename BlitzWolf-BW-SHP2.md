@@ -8,15 +8,21 @@ To open the case you will need a triangular bit (2,3mm).
 
 [[/images/bw-shp2/screw.jpg| height=200px]]
 
-The design is based on the ESP8285 with 1MB integrated flash ([Datasheet](https://www.espressif.com/sites/default/files/documentation/0a-esp8285_datasheet_en.pdf)).
+The design is based on the ESP8266-S3 module with 1MB flash ([Datasheet](https://fccid.io/2AKBPESP8266-S3/User-Manual/User-Manual-3594791)).
 
-| ESP Port | Description |
-|----------|-------------|
-| IO0      | red LED  (low active) |
-| IO2      | blue LED (low active) |
-| IO13     | button (low active) |
-| IO15     | relay (high active) |
-  
+Pins of the ESP8266-S3 down are:
+
+| left |  | right |  |
+|------|--|-------|--|
+| TOUT | | EN | |
+| IO12 | | IO14 |  |
+| IO15 | relay | IO13 | button (low act.) |
+| IO2  | blue LED (low act.) | IO0  | red LED (low act.) |
+| IO5  |  | IO4 |  |
+| TXD  |  | RXD |  |
+| GND  |  |3v3  |  |
+
+
 
 Power meter chip marked with HJL-01, 1749CYH, D797480E
 
