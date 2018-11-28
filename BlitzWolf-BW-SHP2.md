@@ -1,6 +1,5 @@
 
 
-
 ## Hardware
 
 [[/images/bw-shp2/bw-shp2.jpg| width=400px]]
@@ -16,7 +15,10 @@ The design is based on the ESP8285 with 1MB integrated flash ([Datasheet](https:
 | IO0      | red LED  (low active) |
 | IO2      | blue LED (low active) |
 | IO13     | button (low active) |
-| IO15     | relay |
+| IO15     | relay (high active) |
+  
+
+Power meter chip marked with HJL-01, 1749CYH, D797480E
 
 ### PCB Top Side
 
