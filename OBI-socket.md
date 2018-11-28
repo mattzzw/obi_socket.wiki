@@ -1,4 +1,3 @@
-# Welcome to the obi_socket wiki!
 
 - [Hardware](#hardware)
 - [Powering the Device](#powering-the-device)
