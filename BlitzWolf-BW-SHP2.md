@@ -10,7 +10,7 @@ To open the case you will need a triangular bit (2,3mm).
 
 The design is based on the ESP8266-S3 module with 1MB flash ([Datasheet](https://fccid.io/2AKBPESP8266-S3/User-Manual/User-Manual-3594791)).
 
-Pins of the ESP8266-S3 down are:
+Pinout of the ESP8266-S3:
 
 | left |  | right |  |
 |------|--|-------|--|
