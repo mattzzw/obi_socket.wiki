@@ -1,4 +1,5 @@
 # Welcome to the obi_socket Wiki
+
 ## Warning
 
 :bangbang: :warning: :bangbang:
@@ -12,6 +13,8 @@ Use an isolating transformer.
 I'm not joking.
 
 The much safer way: Power your ESP with 5V. 
+
+## Software
 
 ## Supported Hardware
 
