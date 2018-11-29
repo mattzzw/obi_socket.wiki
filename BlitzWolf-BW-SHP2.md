@@ -8,6 +8,8 @@ To open the case you will need a triangular bit (2,3mm).
 
 [[/images/bw-shp2/screw.jpg| height=200px]]
 
+PCB revision is 3.3
+
 The design is based on the ESP8266-S3 module with 1MB flash ([Datasheet](https://fccid.io/2AKBPESP8266-S3/User-Manual/User-Manual-3594791)).
 
 Pinout of the ESP8266-S3:
