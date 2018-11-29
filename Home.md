@@ -7,7 +7,7 @@
 - [MQTT](#mqtt)
 
 ## Intro
-There are several cheap wifi sockets around and most of them are already supported by excellent projects like [Tasmota](https://github.com/arendst/Sonoff-Tasmota) - including this socket.
+There are several cheap wifi sockets around and most of them are already supported by excellent projects like [Tasmota](https://github.com/arendst/Sonoff-Tasmota) or [ESPurna](https://github.com/xoseperez/espurna) - including this socket.
 
 However, the objective of this project is about creating a Python based software that provides a REST-like api to control the socket via http calls.
 
