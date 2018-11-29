@@ -17,10 +17,10 @@ Pinout of the ESP8266-S3:
 | left |  | right |  |
 |------|--|-------|--|
 | TOUT | | EN | |
-| IO12 | | IO14 |  |
+| IO12 | SEL Pin HJL-01 | IO14 | CF1 Pin HJL-01 |
 | IO15 | relay [see note below] | IO13 | button (low act.) |
 | IO2  | blue LED (low act.) | IO0  | red LED (low act.) |
-| IO5  |  | IO4 |  |
+| IO5  | CF Pin HJL-01 | IO4 |  |
 | TXD  |  | RXD |  |
 | GND  |  |3v3  |  |
 
