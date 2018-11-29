@@ -24,7 +24,9 @@ Pinout of the ESP8266-S3:
 
 The relay is an low active opener. That means without power the socket is `on`. Only when the socket is started, the relay is switched `off` actively. (low active opener = high active closing switch)
 
-Power meter chip marked with HJL-01, 1749CYH, D797480E (https://github.com/xoseperez/espurna/commit/cb63e2659bf80ef943dee1ac4019e52f029056f7)
+Power meter chip is marked with HJL-01, 1749CYH, D797480E. It seems to be functional equivalent to 
+ HLW8012 (minus different resistor values leading to different ratios.
+See https://github.com/xoseperez/espurna/commit/cb63e2659bf80ef943dee1ac4019e52f029056f7
 
 ### PCB Top Side
 
