@@ -18,13 +18,12 @@ Pinout of the ESP8266-S3:
 |------|--|-------|--|
 | TOUT | | EN | |
 | IO12 | SEL Pin HJL-01 | IO14 | CF1 Pin HJL-01 |
-| IO15 | relay [see note below] | IO13 | button (low act.) |
+| IO15 | relay (high act.) | IO13 | button (low act.) |
 | IO2  | blue LED (low act.) | IO0  | red LED (low act.) |
 | IO5  | CF Pin HJL-01 | IO4 |  |
 | TXD  |  | RXD |  |
 | GND  |  |3v3  |  |
 
-The relay is an low active opener. That means without power the socket is `on`. Only when the socket is started, the relay is switched `off` actively. (low active opener = high active closing switch)
 
 Power meter chip is marked with HJL-01, 1749CYH, D797480E. It seems to be functional equivalent to 
  HLW8012 or BL0937 (minus different resistor values leading to different ratios.
