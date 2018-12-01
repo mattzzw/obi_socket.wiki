@@ -33,7 +33,7 @@ os.mkdir(’static’)
 os.mkdir('obi_socket')
 ```
 
-Now you can either use the webREPL page, rshell or `./cp_esp.sh` to transfer the python files to the ESP.
+Now you can either use the webREPL page, rshell or `./cp_esp.sh` (uses webrepl_cli) to transfer the python files to the ESP.
 Don't forget to copy the .css file into the `static` folder on the ESP as well.
 
 Copy python code:
