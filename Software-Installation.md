@@ -39,6 +39,7 @@ Don't forget to copy the .css file into the `static` folder on the ESP as well.
 Copy python code:
 
 `./cp_esp.sh boot.py main.py`
+
 `./cp_esp.sh obi_socket/*`
 
 Copy css file to ESP via webrepl_cli:
