@@ -1,3 +1,6 @@
+- [Hardware](#hardware)
+- [Powering the Device](#powering-the-device)
+- [Adding a Serial Interface](#adding-a-serial-interface)
 
 
 ## Hardware
@@ -50,5 +53,4 @@ Feeding 3v3 directly to Pin 3v3 will also work fine.
 
 [[/images/bw-shp2/cables.jpg|width=400px]]
 
-## Flashing the Device
 
