@@ -2,6 +2,8 @@
 - [Powering the Device](#powering-the-device)
 - [Adding a Serial Interface](#adding-a-serial-interface)
 
+***
+
 
 ## Hardware
 
