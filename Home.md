@@ -7,7 +7,7 @@
 - [MQTT](#mqtt)
 
 ## Intro
-There are several cheap wifi sockets around and most of them are already supported by excellent projects like [Tasmota](https://github.com/arendst/Sonoff-Tasmota) or [ESPurna](https://github.com/xoseperez/espurna) - including this socket.
+There are several cheap "smart" wifi sockets around and most of them are already supported by excellent projects like [Tasmota](https://github.com/arendst/Sonoff-Tasmota) or [ESPurna](https://github.com/xoseperez/espurna) - including this socket.
 
 However, the objective of this project is about creating a Python based software that provides a REST-like api to control the socket via http calls.
 
@@ -16,7 +16,7 @@ The project started out with a 9€ wifi enabled power socket from OBI - hence t
 ## Supported Hardware
 
 - ✅ [[OBI socket]]  
-- 🚧 [[BlitzWolf BW SHP2]] - also known as SP1
+- ✅ [[BlitzWolf BW SHP2]] - also known as SP1
 
 ## Warning
 
