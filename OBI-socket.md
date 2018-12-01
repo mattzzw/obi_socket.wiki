@@ -2,9 +2,7 @@
 - [Hardware](#hardware)
 - [Powering the Device](#powering-the-device)
 - [Adding a Serial Interface](#adding-a-serial-interface)
-- [Flashing the Device](#flashing-the-device)
-- [Setting up the Device](#setting-up-the-device)
-- [Setting up the wifi client](#setting-up-the-wifi-client)
+
 
 ----
 
