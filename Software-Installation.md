@@ -25,7 +25,7 @@ Replug/reset the ESP.
 Once the system is flashed with micropython and restarted the socket will show up as an wireless access point with the name `MicroPython-AABBCC` (AABBCC are the last 6 digits of its MAC address). The default password for the WiFi is `micropythoN` (capital 'N'). 
 
 
-Create `static` folder on ESP (picoweb seems to require that in order to serve css files):
+Create folders for css files and the obi_socket python package:
 
 ```
 import os
@@ -33,7 +33,7 @@ os.mkdir(’static’)
 os.mkdir('obi_socket')
 ```
 
-Now you can either use the webREPL page or `./cp_esp.sh` to transfer the python files to the ESP.
+Now you can either use the webREPL page, rshell or `./cp_esp.sh` to transfer the python files to the ESP.
 Don't forget to copy the .css file into the `static` folder on the ESP as well.
 
 Copy python code:
