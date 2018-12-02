@@ -18,7 +18,7 @@ The project started out with a 9€ wifi enabled power socket from OBI - hence t
 
 | <img src="https://github.com/mattzzw/obi_socket/wiki/images/product.jpg" height="200px"> | <img src="https://github.com/mattzzw/obi_socket/wiki/images/bw-shp2/bw-shp2.jpg" height="200px"> |
 |---|---|
-| ✅  [[OBI socket]] | ✅  [[BlitzWolf BW SHP2]]  | 
+| ✅  [[OBI socket]] 2nd gen | ✅  [[BlitzWolf BW SHP2]]  | 
 
 And probably a lot more esp8266-based smart sockets...
 
