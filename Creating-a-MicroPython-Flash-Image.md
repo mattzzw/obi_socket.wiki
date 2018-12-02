@@ -1,4 +1,7 @@
 ## Creating your own flash image
+
+I am using pfalcon's [MicroPython fork](https://github.com/pfalcon/micropython)
+
 ### Using Vagrant
 I found this adafruit howto to be very helpful:
 
@@ -12,7 +15,8 @@ Read [Using the Toolchain](https://github.com/pfalcon/esp-open-sdk) of the esp-o
 
 This is very beneficial for saving precious SRAM!
 
-- Be sure you have all the submodules initialized: `git submodule update --init`
+- Be sure you have all the submodules initialized:
+   - in ~/micropython:  `git submodule update --init`
 - in ~/micropython/mpy-cross: `make`
 
 - clone [picoweb](https://github.com/pfalcon/picoweb)
