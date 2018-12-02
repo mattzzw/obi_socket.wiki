@@ -6,7 +6,7 @@ I found this adafruit howto to be very helpful:
 
 ### Using your own environment
 
-Read [Using the Toolchain](https://github.com/pfalcon/esp-open-sdk)
+Read [Using the Toolchain](https://github.com/pfalcon/esp-open-sdk) of the esp-open-sdk.
 
 ## Baking in modules into frozen bytecode
 
