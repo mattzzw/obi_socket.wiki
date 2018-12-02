@@ -4,10 +4,15 @@ I found this adafruit howto to be very helpful:
 
 [ESP8266 & MicroPython SDK Virtual Machine](https://github.com/adafruit/esp8266-micropython-vagrant)
 
+### Using your own environment
+
+Read [Using the Toolchain](https://github.com/pfalcon/esp-open-sdk)
+
 ## Baking in modules into frozen bytecode
 
 This is very beneficial for saving precious SRAM!
 
+- Be sure you have all the submodules initialized: `git submodule update --init`
 - in ~/micropython/mpy-cross: `make`
 
 - clone [picoweb](https://github.com/pfalcon/picoweb)
