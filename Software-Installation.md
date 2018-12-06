@@ -29,7 +29,7 @@ Create folders for css files and the obi_socket python package:
 
 ```
 import os
-os.mkdir(’static’)
+os.mkdir('static')
 os.mkdir('obi_socket')
 ```
 
@@ -44,7 +44,7 @@ Copy python code:
 
 Copy css file to ESP via webrepl_cli:
 
-`./cp_esp.sh static/mini-default.css`
+`./cp_esp.sh static/mini-default.min.css`
 
 Restart the device and the web-app should start.
 
