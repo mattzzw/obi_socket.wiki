@@ -53,8 +53,6 @@ The much safer way: Power your socket with 5V or 3v3. Check the hardware pages f
 
 ## MQTT
 
-🚧 Right now MQTT is not working stable in obi_socket (disconnects, freezing socket, ...) - Any help is appreciated.
-
 MQTT settings can be changed in the /SETUP menu. The initial default settings for MQTT are 
 
 ```
